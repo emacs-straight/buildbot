@@ -1,2 +1,2 @@
 ;; Generated package description from buildbot.el  -*- mode: lisp-data; no-byte-compile: t; lexical-binding:t -*-
-(define-package "buildbot" "0.0.1.0.20261122.1" "A Buildbot client for emacs" '((emacs "28")) :commit "fb0660ee2e8223be1bbedb591ea1ffa27eedd74d" :authors '(("Yuchen Pei" . "id@ypei.org")) :maintainer '("Yuchen Pei" . "id@ypei.org") :keywords '("buildbot" "continuous integration") :url "https://g.ypei.me/buildbot.el.git")
+(define-package "buildbot" "0.0.1.0.20261214.2" "A Buildbot client for emacs" '((emacs "28")) :commit "bcfb7f6a5881b4d538b3f2e9c135e437bdd24cce" :authors '(("Yuchen Pei" . "id@ypei.org")) :maintainer '("Yuchen Pei" . "id@ypei.org") :keywords '("buildbot" "continuous integration") :url "https://g.ypei.me/buildbot.el.git")
